@@ -97,7 +97,7 @@ export function Footer() {
         <form action={action} className="mt-4 flex flex-wrap gap-2"><input type="hidden" name="intent" value="newsletter" /><input aria-label="Newsletter email" name="email" type="email" maxLength={254} required className="min-h-11 min-w-0 flex-1 rounded-lg bg-white px-3 text-sm text-ink" placeholder="Your email address" /><button disabled={pending} className={button}>{pending ? 'Saving…' : 'Subscribe'}</button></form>
         {state.message && <p role="status" className="mt-2 text-sm">{state.message}</p>}
       </div></div>
-    <div className="flex flex-wrap justify-between gap-3 border-t border-white/30 py-6 pr-12 text-sm text-[#f5efeb]"><p>© {new Date().getFullYear()} First Key Estate. All rights reserved.</p><p>Gurugram, Haryana</p></div>
+    <div className="flex flex-wrap justify-between gap-3 border-t border-white/30 py-6 pr-12 text-sm text-[#f5efeb]"><p>© {new Date().getFullYear()} First Key Estate. All rights reserved.</p><p>{address}</p></div>
   </div></footer>
 }
 
