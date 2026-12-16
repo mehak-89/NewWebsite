@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Create polished website designs with intuitive tools that help users bring ideas to life and build a professional online presence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
