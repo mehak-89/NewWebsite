@@ -1,9 +1,10 @@
 export const nav = ['Home', 'Properties', 'Services', 'About', 'Blog', 'Contact']
 export const categories = ['All Properties', 'Apartments', 'Villas', 'Plots', 'Commercial']
-export const phone = '+91 124 555 0142'
+export const phone = '+91 92783 00001'
 export const email = 'hello@firstkeyestate.com'
-export const call = 'tel:+911245550142'
-export const whatsapp = 'https://wa.me/911245550142'
+const phoneDigits = phone.replace(/\s/g, '')
+export const call = `tel:${phoneDigits}`
+export const whatsapp = `https://wa.me/${phoneDigits.slice(1)}`
 export const address = 'First Key Estate · Golf Course Road, Sector 54, Gurugram, Haryana'
 export const estateImg = (name: string) => `/estate/${name}.webp`
 
