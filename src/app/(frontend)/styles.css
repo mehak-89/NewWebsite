@@ -1,4 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --color-brand: #216974;
+  --color-deep: #123b41;
+  --color-accent: #d44d2b;
+  --color-action: #b83f22;
+  --color-ink: #211e1c;
+  --color-brown: #584c45;
+  --color-mist: #e7e5e6;
+  --color-paper: #f8f7f5;
+  --animate-arrive: arrive 700ms ease-out both;
+  @keyframes arrive {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 92px; }
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
 
 .figma-custom-code-fragment {
   display: contents;

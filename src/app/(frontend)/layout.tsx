@@ -8,13 +8,13 @@ import {
 } from "@/lib/make-site-settings"
 import "./styles.css"
 
-const defaultTitle = "figma-make-app"
+const defaultTitle = "First Key Estate | Real Estate in Gurugram"
 const title = makeSiteSettings.title ?? defaultTitle
 const description =
   makeSiteSettings.description ??
-  "Built with Next.js, Payload CMS, and Tailwind CSS"
-const favicon = makeSiteSettings.icons?.icon ?? "/favicon.svg"
-const socialImage = makeSiteSettings.openGraph?.image
+  "Explore homes, villas, land and commercial property in Gurugram with First Key Estate. Buy, sell or rent with local guidance."
+const favicon = makeSiteSettings.icons?.icon ?? "/estate/logo.webp"
+const socialImage = makeSiteSettings.openGraph?.image ?? "/estate/hero.webp"
 const googleAnalyticsId = sanitizeHtmlAttribute(
   makeSiteSettings.analytics?.googleAnalyticsId,
 )
@@ -58,7 +58,7 @@ export default function RootLayout({
         {renderHeadCustomCode(customScripts?.headStart, "head-start")}
         {renderHeadCustomCode(customScripts?.headEnd, "head-end")}
       </head>
-      <body className="min-h-screen bg-white text-zinc-950 antialiased">
+      <body className="min-h-screen bg-white font-inter text-ink antialiased">
         <BodyCustomCode html={customScripts?.bodyStart} />
         {addBypassLinks && (
           <a className="figma-bypass-link" href="#root">
