@@ -1,7 +1,7 @@
 export const nav = ['Home', 'Properties', 'Services', 'About', 'Blog', 'Contact']
 export const categories = ['All Properties', 'Apartments', 'Villas', 'Plots', 'Commercial']
 export const phone = '+91 92783 00001'
-export const email = 'hello@firstkeyestate.com'
+export const website = 'dreamstartreality.com'
 const phoneDigits = phone.replace(/\s/g, '')
 export const call = `tel:${phoneDigits}`
 export const whatsapp = `https://wa.me/${phoneDigits.slice(1)}`
